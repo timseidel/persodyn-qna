@@ -19,6 +19,7 @@ Jede Änderung auf dem `main`-Branch wird automatisch über GitHub Actions gebau
 | `persodyn.scss` | Das PerSoDyn-Design (Farben, Schrift, Karte, Überschriften) – übernommen aus dem Studien-Theme im `persodyn`-Repo. |
 | `styles.css` | Optische Feinheiten (optional), u. a. die Logos in der Kopfleiste. |
 | `images/` | PerSoDyn- und Uni-Münster-Logo, Favicon. |
+| `assets/` | PDFs (z. B. Teilnahmeinformationen) – werden unter `persodyn.de/assets/…` veröffentlicht. |
 | `.github/workflows/publish.yml` | Automatische Veröffentlichung. Bitte nicht ändern. |
 | `_site/` | Erzeugte Webseite – wird automatisch gebaut, nicht von Hand bearbeiten (ist nicht im Git). |
 
@@ -54,6 +55,27 @@ Nützliche Formatierungen:
 Ein hervorgehobener Hinweiskasten. Statt "note" geht auch "tip", "warning" oder "important".
 :::
 ```
+
+### PDFs (Teilnahmeinformationen) verlinken
+
+Die PDFs liegen im Ordner `assets/` und werden automatisch mit veröffentlicht. Zum Verlinken einfach eine dieser Zeilen an die passende Stelle in `index.qmd` kopieren (den Linktext in eckigen Klammern kannst du frei anpassen):
+
+```markdown
+[**Teilnahmeinformation**](assets/Teilnehmerinformation.pdf){target="_blank"}
+
+[**Teilnahmeinformation für Fremdberichte**](assets/Teilnehmerinformation_Fremdbericht.pdf){target="_blank"}
+```
+
+`{target="_blank"}` sorgt dafür, dass das PDF in einem neuen Tab aufgeht.
+
+Direkte Links (z. B. für den formr-Run oder E-Mails):
+
+- https://persodyn.de/assets/Teilnehmerinformation.pdf
+- https://persodyn.de/assets/Teilnehmerinformation_Fremdbericht.pdf
+
+**PDF aktualisieren:** Die alte Datei in `assets/` durch die neue ersetzen und dabei **genau denselben Dateinamen** verwenden – dann funktionieren alle Links weiter. Wird der Name geändert, gehen die Links in formr kaputt.
+
+**Neues PDF:** In `assets/` ablegen und genauso verlinken: `[Linktext](assets/Dateiname.pdf){target="_blank"}`. Dateinamen am besten ohne Leerzeichen und Umlaute.
 
 Jede Frage bekommt automatisch einen Link-Anker – wenn du mit der Maus über eine Frage fährst, erscheint ein kleines Link-Symbol. So kann man Teilnehmenden direkt den Link zu einer bestimmten Antwort schicken.
 

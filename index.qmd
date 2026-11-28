@@ -72,6 +72,10 @@ In der Studie untersuchen wir, wie Menschen soziale Begegnungen erleben und wie 
 
 Personen, die einen Fremdbericht ausfüllen, können an unserer **Verlosung von 50 Wunschgutscheinen im Wert von jeweils 50 €** teilnehmen. Die Teilnahme an der Verlosung ist freiwillig. Weitere Informationen zur Teilnahme an der Verlosung erhältst du im Fragebogen.
 
+### Wo finde ich die Teilnahmeinformation für den Fremdbericht?
+
+Alle Informationen zur Teilnahme und zum Umgang mit deinen Daten findest du in der [**Teilnahmeinformation für Fremdberichte**](assets/Teilnehmerinformation_Fremdbericht.pdf){target="_blank"}.
+
 ### Kann ich auch selbst an der Studie teilnehmen?
 
 Ja! Wenn du selbst an der vollständigen Studie teilnehmen möchtest, musst du **18 bis 35 Jahre alt** sein, **Deutschkenntnisse auf Muttersprachniveau** und ein **eigenes Smartphone** haben. Studierst du im M.Sc. Psychologie mit dem Schwerpunkt "Klinische Psychologie und Psychotherapie", kannst du nur teilnehmen, wenn du noch nicht im dritten oder einem höheren Semester bist.
@@ -82,7 +86,7 @@ Für die vollständige Studienteilnahme erhältst du **100 €**. Psychologie- u
 
 ## Weitere Informationen
 
-Alle wichtigen Informationen zur Teilnahme und zum Umgang mit deinen Daten findest du in unserer [**Teilnahmeinformation**](Teilnehmerinformation.pdf). Dort kannst du dich ausführlicher über die Studie informieren.
+Alle wichtigen Informationen zur Teilnahme und zum Umgang mit deinen Daten findest du in unserer [**Teilnahmeinformation**](assets/Teilnehmerinformation.pdf){target="_blank"}. Dort kannst du dich ausführlicher über die Studie informieren.
 
 ## Kontakt
 

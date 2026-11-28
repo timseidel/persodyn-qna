@@ -4,6 +4,7 @@ project:
   resources:
     - fonts/*
     - images/
+    - assets/
 
 website:
   title: "PerSoDyn – Fragen & Antworten"
