@@ -3,7 +3,7 @@ title: "Fragen & Antworten zur PerSoDyn-Studie"
 subtitle: "Alles Wichtige zur Teilnahme auf einen Blick"
 ---
 
-Willkommen! Auf dieser Seite findest du die wichtigsten Informationen zur PerSoDyn-Studie.
+[Hier klicken, um dich zur PerSoDyn-Studie anzumelden](https://studien.uni-muenster.de/persodyn-signup?_new_session=1){.btn .btn-primary style="color: #fff !important; font-weight: 700; font-size: 1.1rem; padding: 0.4rem 0.85rem;" target="_blank"}
 
 ## Allgemeines zur Studie
 
@@ -21,7 +21,7 @@ Die Studie wird an der Universität Münster von der Arbeitseinheit für Psychol
 
 Teilnehmen können Personen, die **18 bis 35 Jahre alt** sind, **Deutschkenntnisse auf Muttersprachniveau** und ein **eigenes Smartphone** haben. Wenn du im Masterstudiengang Klinische Psychologie und Psychotherapie (KliPPT) studierst, darfst du dich noch nicht im dritten oder einem höheren Semester befinden.
 
-[Hier](https://studien.uni-muenster.de/persodyn-signup?_new_session=1){target="_blank"} kannst du dich für die Teilnahme an der Studie anmelden.
+[**Hier**](https://studien.uni-muenster.de/persodyn-signup?_new_session=1){target="_blank" style="text-decoration: underline; text-underline-offset: 0.15em;"} kannst du dich für die Teilnahme an der Studie anmelden.
 
 ### Wie läuft die Studie ab?
 
@@ -82,7 +82,7 @@ Ja! Wenn du selbst an der vollständigen Studie teilnehmen möchtest, musst du *
 
 Für die vollständige Studienteilnahme erhältst du **100 €**. Psychologie- und Sportstudierende können stattdessen bis zu **10 VP-Stunden und zusätzlich 20 €** erhalten, wenn sie alle Studienbestandteile absolvieren. Informationen zum Ablauf der Studie findest du unter [Wie läuft die Studie ab?](#wie-läuft-die-studie-ab).
 
-[Hier](https://studien.uni-muenster.de/persodyn-signup?_new_session=1){target="_blank"} kannst du dich für die Studie anmelden.
+Klicke [HIER](https://studien.uni-muenster.de/persodyn-signup?_new_session=1){target="_blank"}, um dich für die Studie anzumelden.
 
 ## Weitere Informationen
 
